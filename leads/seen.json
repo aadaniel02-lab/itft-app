@@ -920,6 +920,106 @@
    "id": "wellthee",
    "brand": "wellthee",
    "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "journe",
+   "brand": "Journée",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "neoprotein",
+   "brand": "Neo Protein",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "droplet",
+   "brand": "Droplet",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "adaptoheal",
+   "brand": "Adaptoheal",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "tryunwind",
+   "brand": "Try Unwind",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "buoy",
+   "brand": "Buoy",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "muracha",
+   "brand": "Muracha",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "theqi",
+   "brand": "The Qi",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "blendsmiths",
+   "brand": "Blendsmiths",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "copinaco",
+   "brand": "Copina Co",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "thehealtea",
+   "brand": "The Healtea",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "drinkjuni",
+   "brand": "Drink Juni",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "superfrau",
+   "brand": "Superfrau",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "betterbooch",
+   "brand": "Better Booch",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "sonni",
+   "brand": "SONNI",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "iota",
+   "brand": "iota",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "boodabutter",
+   "brand": "Booda Butter",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "sonsieskin",
+   "brand": "Sonsie Skin",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "humblebrands",
+   "brand": "Humble Brands",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "kombuchabelot",
+   "brand": "Kombucha Belot",
+   "firstSeen": "2026-11-30"
   }
  ]
 }
