@@ -1020,6 +1020,81 @@
    "id": "kombuchabelot",
    "brand": "Kombucha Belot",
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "pastyman",
+   "brand": "Pasty Man",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "dayly",
+   "brand": "DAYLY",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "witproteins",
+   "brand": "Wit Proteins",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "anori",
+   "brand": "AN ORI",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "nomadic",
+   "brand": "Nomadic",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "logoff",
+   "brand": "Log Off",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "haeskn",
+   "brand": "HAESKN",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "vora",
+   "brand": "VORA",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "imwater",
+   "brand": "im Water",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "buffbeauty",
+   "brand": "Buff Beauty",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "roso",
+   "brand": "Roso",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "dailylioness",
+   "brand": "Daily Lioness",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "sluff",
+   "brand": "Sluff",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "comechido",
+   "brand": "Come Chido",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "macre",
+   "brand": "Macré Cosmetics",
+   "firstSeen": "2026-12-01"
   }
  ]
 }
