@@ -1295,6 +1295,106 @@
       "id": "lenose",
       "brand": "LeNOSE",
       "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "prettytastytea",
+      "brand": "Pretty Tasty Tea",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "hotgirlsoda",
+      "brand": "Hot Girl Soda",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "bawi",
+      "brand": "Bawi",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "chuh",
+      "brand": "CHUH Matcha",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "leisurehydration",
+      "brand": "Leisure Hydration",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "puregeniusprotein",
+      "brand": "Pure Genius Protein",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "fruga",
+      "brand": "FRUGA",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "joey",
+      "brand": "Joe'y",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "explorercoldbrew",
+      "brand": "Explorer Cold Brew",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "bluebear",
+      "brand": "Blue Bear",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "potion",
+      "brand": "Potion",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "avoroots",
+      "brand": "Avoroots",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "zomateacollection",
+      "brand": "Zoma Tea Collection",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "rallybear",
+      "brand": "RallyBear",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "auma",
+      "brand": "AUMA Sparkling Tea",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "slowmornings",
+      "brand": "SlowMornings",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "finnsul",
+      "brand": "FINNSUL",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "esspo",
+      "brand": "Esspo",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "matchamexico",
+      "brand": "Matcha México",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "boticafloral",
+      "brand": "Botica Floral",
+      "firstSeen": "2026-12-08"
     }
   ]
 }
