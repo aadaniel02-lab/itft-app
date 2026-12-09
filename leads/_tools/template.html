@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leads __DATE__</title>
+<meta name="claude:search" content="Daily outreach list of product brands with a ready-to-copy Instagram DM for each, links to their Instagram and website, and buttons to mark DM sent, replied, call or client. Dark mobile-friendly checklist, one page per day.">
+<style>
+:root{--bg:#0B0B0E;--card:#15151B;--line:#262630;--tx:#F2F2F5;--mu:#9A9AA6;--bl:#2F5BFF;--lime:#D4FF3A;--hot:#FF6B4A;--warm:#FFC93A;--cold:#6FA8FF}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:16px 14px 80px;max-width:720px;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.k{color:var(--mu);font-size:12px;letter-spacing:.08em;text-transform:uppercase}h1{margin:2px 0 12px;font-size:28px}
+.prog{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.big{font-size:34px;font-weight:700}.big small{font-size:18px;color:var(--mu);font-weight:500}
+.tr{height:8px;background:#23232b;border-radius:9px;overflow:hidden;margin-top:8px}.fl{height:100%;background:var(--lime);width:0;transition:width .25s}
+.banner{background:#1B1E33;border:1px solid #2B3157;border-radius:12px;padding:10px 12px;color:#C9CCF0;font-size:14px;margin-bottom:12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}.filters button{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:99px;padding:7px 13px;font-size:14px}.filters button.on{background:var(--bl);border-color:var(--bl)}
+</style>
+<div class="k">Leads</div><h1 id="ttl"></h1>
+<section class="prog"><div class="k">DMs sent today</div><div class="big"><span id="sent">0</span><small>/20</small></div><div class="tr"><div class="fl" id="bar"></div></div></section>
+<div class="banner" id="note" hidden></div>
+<div class="filters" id="filters"></div>
+<div id="list"></div>
+<style>
+.lead{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:14px;display:grid;gap:10px}
+.lead.done{opacity:.55}
+.lh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.lh h3{margin:0;font-size:20px}.num{color:var(--mu);font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.chip{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--mu)}
+.r-HOT{color:var(--hot);border-color:var(--hot)}.r-WARM{color:var(--warm);border-color:var(--warm)}.r-COLD{color:var(--cold);border-color:var(--cold)}
+.what{font-size:15px}.why{font-size:14px;color:#C9C9D2}.sig{font-size:13px;color:var(--mu)}.sig b{display:block;color:var(--tx);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.dmlbl{font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.dmbox{background:#0F0F14;border:1px solid var(--line);border-radius:12px;padding:11px;font-size:15px;white-space:pre-wrap}.ph{background:#3A3410;color:var(--lime);border-radius:5px;padding:0 3px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:#1D1D25;color:var(--tx);font-size:15px;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--lime);color:#111;border-color:var(--lime);font-weight:600}.btn.sm{min-height:38px;font-size:14px;padding:0 12px}
+.contact{font-size:13px;color:var(--mu);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.stg{min-height:42px;border-radius:10px;border:1px solid var(--line);background:#14141a;color:var(--mu);font-size:14px;cursor:pointer}.stg.on{background:var(--bl);border-color:var(--bl);color:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#111;padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
+</style>
+<div class="toast" id="toast"></div>
+<script>
+const DATA=__DATA__;
+const KEY='leads.'+DATA.date;
+let ST={};try{ST=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let filter='all';
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1400)}
+function copy(t){
+  const ok=()=>toast('Copied');
+  const fb=()=>{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast('Select the text and copy it')}a.remove()};
+  try{navigator.clipboard.writeText(t).then(ok).catch(fb)}catch(e){fb()}
+}
+function adsUrl(l){const cc=String(l.country).toUpperCase()==='MX'?'MX':'US';return `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=${cc}&q=${encodeURIComponent(l.brand)}&search_type=keyword_unordered&media_type=all`}
+function card(l,i,n){
+  const s=ST[l.id]||{};
+  const ig=String(l.instagram||'').replace(/^@/,'');
+  const site=l.website?(/^https?:/.test(l.website)?l.website:'https://'+l.website):'';
+  const dm=esc(l.dm||'').replace(/\[[^\]]+\]/g,m=>`<span class="ph">${m}</span>`);
+  const r=String(l.rating||'').toUpperCase();
+  return `<article class="lead ${s.dm?'done':''}" data-id="${esc(l.id)}">
+  <div class="lh"><div><h3>${esc(l.brand)}</h3><div class="num">${i+1} / ${n}</div></div>
+  <div class="chips">${r?`<span class="chip r-${r}">${r}</span>`:''}${l.category?`<span class="chip">${esc(l.category)}</span>`:''}<span class="chip">${esc(String(l.country).toUpperCase())}</span><span class="chip">Check ads</span></div></div>
+  ${l.what?`<div class="what">${esc(l.what)}</div>`:''}${l.why?`<div class="why">${esc(l.why)}</div>`:''}
+  ${l.signal?`<div class="sig"><b>Rating reason</b>${esc(l.signal)}</div>`:''}
+  <div><div class="dmlbl">Instagram DM${l.lang==='es'?' · Spanish':''}</div><div class="dmbox">${dm}</div></div>
+  <div class="acts"><button class="btn pri" data-a="dm">Copy DM</button>
+  ${ig?`<a class="btn" href="https://instagram.com/${encodeURIComponent(ig)}" target="_blank" rel="noopener">@${esc(ig)}</a>`:''}
+  ${site?`<a class="btn sm" href="${esc(site)}" target="_blank" rel="noopener">Website</a>`:''}
+  <a class="btn sm" href="${esc(adsUrl(l))}" target="_blank" rel="noopener">Check ads</a></div>
+  <div class="contact">${l.email?`<span>${esc(l.email)}</span><button class="btn sm" data-a="email">Copy email</button>`:'No public email · use the DM or the site form'}</div>
+  <div class="stages">${[['dm','DM sent'],['replied','Replied'],['call','Call'],['client','Client']].map(([k,t])=>`<button class="stg ${s[k]?'on':''}" data-a="st" data-k="${k}">${t}</button>`).join('')}</div>
+  </article>`}
+function draw(){
+  const L=DATA.leads.filter(l=>filter==='all'||(filter==='todo'?!(ST[l.id]||{}).dm:String(l.rating).toUpperCase()===filter));
+  $('#list').innerHTML=L.map((l,i)=>card(l,DATA.leads.indexOf(l),DATA.leads.length)).join('')||'<div class="banner">Nothing here.</div>';
+  const sent=DATA.leads.filter(l=>(ST[l.id]||{}).dm).length;
+  $('#sent').textContent=sent;$('#bar').style.width=Math.min(100,sent/20*100)+'%';
+  const c=k=>DATA.leads.filter(l=>String(l.rating).toUpperCase()===k).length;
+  $('#filters').innerHTML=[['all','All '+DATA.leads.length],['todo','Not sent yet'],['HOT','Hot '+c('HOT')],['WARM','Warm '+c('WARM')],['COLD','Cold '+c('COLD')]].map(([k,t])=>`<button class="${filter===k?'on':''}" data-f="${k}">${t}</button>`).join('');
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;draw();return}
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const id=b.closest('.lead').dataset.id,l=DATA.leads.find(x=>x.id===id);
+  if(b.dataset.a==='dm')copy(l.dm);
+  else if(b.dataset.a==='email')copy(l.email);
+  else if(b.dataset.a==='st'){const s=ST[id]=ST[id]||{};s[b.dataset.k]=s[b.dataset.k]?0:1;if(b.dataset.k!=='dm'&&s[b.dataset.k])s.dm=1;save();draw()}
+});
+const d=new Date(DATA.date+'T12:00:00');
+$('#ttl').textContent=d.toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
+if(DATA.note){const n=$('#note');n.textContent=DATA.note;n.hidden=false}
+draw();
+</script></body></html>
