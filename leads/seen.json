@@ -1,1500 +1,1600 @@
 {
-  "note": "Brands already delivered. Never repeat any of these. Append each new brand after delivering it.",
-  "brands": [
-    {
-      "id": "howtea",
-      "brand": "How Tea",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "figlia",
-      "brand": "Figlia",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "summercamp",
-      "brand": "Summer Camp",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "visitor",
-      "brand": "Visitor",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "halfday",
-      "brand": "Halfday",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "tilden",
-      "brand": "Tilden",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "kombu",
-      "brand": "KOMBU",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "launa",
-      "brand": "Launa",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "lifeloophealth",
-      "brand": "Life Loop Health",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "solbiome",
-      "brand": "SolBiome",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "gutbff",
-      "brand": "gutBFF",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "betterblends",
-      "brand": "Better Blends",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "thirstee",
-      "brand": "Thirstee",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "keeorganics",
-      "brand": "KEE Organics",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "loamscience",
-      "brand": "LOAM Science",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "woodenspoonherbs",
-      "brand": "Wooden Spoon Herbs",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "juna",
-      "brand": "Juna",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "dieuxskin",
-      "brand": "Dieux Skin",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "yesday",
-      "brand": "Yes Day",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "sincerelyyours",
-      "brand": "Sincerely Yours",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "arey",
-      "brand": "Arey",
-      "firstSeen": "2026-10"
-    },
-    {
-      "id": "arrival",
-      "brand": "Arrival",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "2o3",
-      "brand": "2O3",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "trubond",
-      "brand": "TruBond",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pemi",
-      "brand": "Pemi",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "foryou",
-      "brand": "ForYou",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "efpybeauty",
-      "brand": "Efpy Beauty",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "evenmouth",
-      "brand": "Evenmouth",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "lewie",
-      "brand": "Lewie",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "vitanna",
-      "brand": "Vitanna",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "emotionslabs",
-      "brand": "Emotions Labs",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "somostierra",
-      "brand": "Somos Tierra",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "charmsocialtonic",
-      "brand": "Charm Social Tonic",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "solzi",
-      "brand": "SOLZI",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pillylabs",
-      "brand": "Pilly Labs",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "seramattina",
-      "brand": "Sera & Mattina",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "gummylife",
-      "brand": "Gummy Life",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "vidabebida",
-      "brand": "Vida Bebida",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "maramoli",
-      "brand": "Mar Amoli",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "dappledtonic",
-      "brand": "Dappled Tonic",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "sensewellness",
-      "brand": "Sense Wellness",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "dynasty",
-      "brand": "Dynasty",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "prox",
-      "brand": "Prox",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "zouck",
-      "brand": "Zouck",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "probiotika",
-      "brand": "Probiotika",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "bebidaviva",
-      "brand": "Bebida Viva",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "tart",
-      "brand": "Tart",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "plainspeak",
-      "brand": "Plainspeak",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "vyve",
-      "brand": "VYVE",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "inseasonskin",
-      "brand": "In Season Skin",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "morethannine",
-      "brand": "More Than Nine",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "stripit",
-      "brand": "StripIt",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "yombeauty",
-      "brand": "Yom Beauty",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "kokomiskincare",
-      "brand": "Kokomi Skincare",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "quiin",
-      "brand": "Quiin",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ashnaturalconcept",
-      "brand": "ASH Natural Concept",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "brujasana",
-      "brand": "Bruja Sana",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "dearbiology",
-      "brand": "Dear Biology",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "halfcaff",
-      "brand": "Half Caff",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "supsyrup",
-      "brand": "Sup Syrup",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "landaadaptogenos",
-      "brand": "Landa Adaptógenos",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "umani",
-      "brand": "Umani",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "teiacosmeticos",
-      "brand": "Teia Cosméticos",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "dominga",
-      "brand": "Dominga Kombucha",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "dotti",
-      "brand": "Dotti",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "seltz",
-      "brand": "Seltz",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "botanicus",
-      "brand": "Botanicus",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "saponiq",
-      "brand": "SaponiQ",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "aurive",
-      "brand": "Aurive",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "sparklewellness",
-      "brand": "Sparkle Wellness",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "navimocktails",
-      "brand": "Navi Mocktails",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "wipeoutbeverages",
-      "brand": "Wipeout Beverages",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "sarilla",
-      "brand": "Sarilla",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "kerativ",
-      "brand": "Kerativ",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "000skin",
-      "brand": "000SKIN",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "guthop",
-      "brand": "GUTHOP",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "moodzee",
-      "brand": "Moodzee",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "muxum",
-      "brand": "Muxum",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "kombuchamiamor",
-      "brand": "Kombucha Mi Amor",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "kierokombucha",
-      "brand": "Kiero Kombucha",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "sunello",
-      "brand": "Sunello",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "nabeverageco",
-      "brand": "NA Beverage Co.",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "elisexelisia",
-      "brand": "elise x elisia",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "timebeambeauty",
-      "brand": "Timebeam Beauty",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "kuit",
-      "brand": "KUIT",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "annapurnakombucha",
-      "brand": "Annapurna Kombucha",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "proyectobotanico",
-      "brand": "Proyecto Botánico",
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "glasrose",
-      "brand": "Glasrose",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "norie",
-      "brand": "Norie",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "bult",
-      "brand": "BULT",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "bovitahealth",
-      "brand": "Bovita Health",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "gingerlilytallow",
-      "brand": "Ginger Lily Tallow",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "tryzalt",
-      "brand": "ZALT",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "drinkvibes",
-      "brand": "VIBES Beverages",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "stursi",
-      "brand": "Stursi",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "plaidcircus",
-      "brand": "Plaid Circus",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "purelymushroom",
-      "brand": "Purely Mushroom",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "irisnutrition",
-      "brand": "Iris Nutrition",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "tallowmenow",
-      "brand": "Tallow Me Now",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "nutreluxbeauty",
-      "brand": "NutréLux Beauty",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "sveda",
-      "brand": "SVEDA",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "toothscience",
-      "brand": "ToothScience",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "casanoon",
-      "brand": "Casa Noon",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "osia",
-      "brand": "OSIA",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "driftology",
-      "brand": "Driftology",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "tenneyson",
-      "brand": "Tenneyson",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "garzarosa",
-      "brand": "Garza Rosa",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "cielosur",
-      "brand": "Cielo Sur Cosmética Natural",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "paradisemx",
-      "brand": "Paradise MX",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "elanutrition",
-      "brand": "Ela Nutrition",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "pickie",
-      "brand": "PiCKiE",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "hopkind",
-      "brand": "Hopkind",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "beaune",
-      "brand": "Beaune",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "sayso",
-      "brand": "SAYSO",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "cynic",
-      "brand": "Cynic",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "sweetr",
-      "brand": "sweetr",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "spyre",
-      "brand": "SPYRE",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "littlesaints",
-      "brand": "Little Saints",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "kuraklub",
-      "brand": "Kura Klub",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "animo",
-      "brand": "ÁNIMO",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "drinkplus",
-      "brand": "DRINKPLUS",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "abejareyna",
-      "brand": "Abeja Reyna",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "konecare",
-      "brand": "Koné Care",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "sesen",
-      "brand": "Sesēn Company",
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "saunawater",
-      "brand": "Sauna Water",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "symbi",
-      "brand": "Symbi",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "pow",
-      "brand": "Pow",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "moonbrew",
-      "brand": "MoonBrew",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "tizz",
-      "brand": "TIZZ",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "goodwolf",
-      "brand": "Good Wolf",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "vibbo",
-      "brand": "VIBBO",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "goodbacteria",
-      "brand": "Good Bacteria",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "aluna",
-      "brand": "Aluna",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "afternoontoast",
-      "brand": "Afternoon Toast",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "rmbrkombucha",
-      "brand": "RMBR Kombucha",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "sialb",
-      "brand": "Sialbé",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "pigchi",
-      "brand": "PIGCHI",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "simbitica",
-      "brand": "Simbiótica",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "naanis",
-      "brand": "Naani's",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "nightknight",
-      "brand": "night knight",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "ayurvedist",
-      "brand": "Ayurvedist",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "blueflesh",
-      "brand": "Blue Flesh",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "commons",
-      "brand": "Commons",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "ahal",
-      "brand": "AHAL",
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "sensori",
-      "brand": "Sensori",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "goodalibi",
-      "brand": "Good Alibi",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "greenwashsoap",
-      "brand": "Greenwash Soap",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "lavanae",
-      "brand": "LAVANAĒ",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "tomafelix",
-      "brand": "Félix",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "casadelagua",
-      "brand": "Casa del Agua",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "osquoskin",
-      "brand": "OSQUO",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "tamarbody",
-      "brand": "TAMAR Body",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "skilkskin",
-      "brand": "Skilk Skin",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "gemmi",
-      "brand": "Gemmi",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "olilo",
-      "brand": "OLILO",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "zaiie",
-      "brand": "ZAIIE",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "natureofthings",
-      "brand": "Nature of Things",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "drinkbitte",
-      "brand": "Bitte Soda",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "ceibaessentials",
-      "brand": "Ceiba Essentials",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "goodonya",
-      "brand": "GoodOnya",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "wethydration",
-      "brand": "WET Hydration",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "somsleep",
-      "brand": "Som Sleep",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "hellanutrition",
-      "brand": "Hella Nutrition",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "nubelob",
-      "brand": "NubeLob",
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "allwaysdrops",
-      "brand": "Allways Drops",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "uchie",
-      "brand": "Uchie",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bubluv",
-      "brand": "BUBLUV",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "beneaddlife",
-      "brand": "Bëne Add Life",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "happybeing",
-      "brand": "Happy Being",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "kuii",
-      "brand": "Kuii",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "shinzomatcha",
-      "brand": "Shinzo Matcha",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "ginjan",
-      "brand": "Ginjan Bros",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "healthhack",
-      "brand": "Health Hack",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "ohy",
-      "brand": "OHY",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "kivatonik",
-      "brand": "Kivatonik",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "okra",
-      "brand": "O'kra",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "freshfizzsodas",
-      "brand": "Fresh Fizz Sodas",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "joyburst",
-      "brand": "Joyburst",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "sportea",
-      "brand": "SPORTea",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "dozetea",
-      "brand": "Doze Tea",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "buffed",
-      "brand": "Buffed Energy",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "newcreationsoda",
-      "brand": "New Creation Soda Works",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "syps",
-      "brand": "SYPS",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "wellthee",
-      "brand": "wellthee",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "journe",
-      "brand": "Journée",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "neoprotein",
-      "brand": "Neo Protein",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "droplet",
-      "brand": "Droplet",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "adaptoheal",
-      "brand": "Adaptoheal",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "tryunwind",
-      "brand": "Try Unwind",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "buoy",
-      "brand": "Buoy",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "muracha",
-      "brand": "Muracha",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "theqi",
-      "brand": "The Qi",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "blendsmiths",
-      "brand": "Blendsmiths",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "copinaco",
-      "brand": "Copina Co",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "thehealtea",
-      "brand": "The Healtea",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "drinkjuni",
-      "brand": "Drink Juni",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "superfrau",
-      "brand": "Superfrau",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "betterbooch",
-      "brand": "Better Booch",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "sonni",
-      "brand": "SONNI",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "iota",
-      "brand": "iota",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "boodabutter",
-      "brand": "Booda Butter",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "sonsieskin",
-      "brand": "Sonsie Skin",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "humblebrands",
-      "brand": "Humble Brands",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "kombuchabelot",
-      "brand": "Kombucha Belot",
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "pastyman",
-      "brand": "Pasty Man",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "dayly",
-      "brand": "DAYLY",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "witproteins",
-      "brand": "Wit Proteins",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "anori",
-      "brand": "AN ORI",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "nomadic",
-      "brand": "Nomadic",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "logoff",
-      "brand": "Log Off",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "haeskn",
-      "brand": "HAESKN",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "vora",
-      "brand": "VORA",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "imwater",
-      "brand": "im Water",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "buffbeauty",
-      "brand": "Buff Beauty",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "roso",
-      "brand": "Roso",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "dailylioness",
-      "brand": "Daily Lioness",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "sluff",
-      "brand": "Sluff",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "comechido",
-      "brand": "Come Chido",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "macre",
-      "brand": "Macré Cosmetics",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "create",
-      "brand": "Create",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "lonabeauty",
-      "brand": "LONA Beauty",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "supergut",
-      "brand": "Supergut",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "ponlu",
-      "brand": "Ponlu",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "supermoon",
-      "brand": "Supermoon",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "everydayalchemist",
-      "brand": "Everyday Alchemist",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "dirtygut",
-      "brand": "Dirty Gut",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "bakersbotanics",
-      "brand": "Baker's Botanics",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "rello",
-      "brand": "Rello",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "lasemillacolectivo",
-      "brand": "La Semilla Colectivo",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "theeverydaylab",
-      "brand": "The Everyday Lab",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "esspritz",
-      "brand": "Esspritz",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "durangotallowcompany",
-      "brand": "Durango Tallow Company",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "methodorganics",
-      "brand": "Method Organics",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "santocabo",
-      "brand": "Santo Cabo",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "matchafreak",
-      "brand": "Matcha Freak",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "richlymatcha",
-      "brand": "Richly Matcha",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "momismatcha",
-      "brand": "Momi's Matcha",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "squigs",
-      "brand": "Squigs",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "erdaorganic",
-      "brand": "ERDA Organic",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "evilgoods",
-      "brand": "Evil Goods",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "lasaltco",
-      "brand": "LA Salt Co",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "innosupps",
-      "brand": "Inno Supps",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "basqnyc",
-      "brand": "basq NYC",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "seattlesundries",
-      "brand": "Seattle Sundries",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "heilbronherbs",
-      "brand": "Heilbron Herbs",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "linearbeauty",
-      "brand": "Linear Beauty",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "milliezaynsoap",
-      "brand": "Millie Zayn Soap",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "veredorganicbotanicals",
-      "brand": "Vered Organic Botanicals",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "malamamushrooms",
-      "brand": "Malama Mushrooms",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "liquidyouth",
-      "brand": "Liquid Youth",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "poca",
-      "brand": "POCA",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "heist",
-      "brand": "Heist",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "motif",
-      "brand": "Motif",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "wimpdecaf",
-      "brand": "Wimp Decaf Coffee",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "getvelty",
-      "brand": "Velty",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "waterboy",
-      "brand": "Waterboy",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "vive",
-      "brand": "Vive Organic",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "sunnremedies",
-      "brand": "Sunn Remedies",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "lenose",
-      "brand": "LeNOSE",
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "prettytastytea",
-      "brand": "Pretty Tasty Tea",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "hotgirlsoda",
-      "brand": "Hot Girl Soda",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "bawi",
-      "brand": "Bawi",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "chuh",
-      "brand": "CHUH Matcha",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "leisurehydration",
-      "brand": "Leisure Hydration",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "puregeniusprotein",
-      "brand": "Pure Genius Protein",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "fruga",
-      "brand": "FRUGA",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "joey",
-      "brand": "Joe'y",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "explorercoldbrew",
-      "brand": "Explorer Cold Brew",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "bluebear",
-      "brand": "Blue Bear",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "potion",
-      "brand": "Potion",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "avoroots",
-      "brand": "Avoroots",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "zomateacollection",
-      "brand": "Zoma Tea Collection",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "rallybear",
-      "brand": "RallyBear",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "auma",
-      "brand": "AUMA Sparkling Tea",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "slowmornings",
-      "brand": "SlowMornings",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "finnsul",
-      "brand": "FINNSUL",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "esspo",
-      "brand": "Esspo",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "matchamexico",
-      "brand": "Matcha México",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "boticafloral",
-      "brand": "Botica Floral",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "fiome",
-      "brand": "Fiome",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "kacetea",
-      "brand": "Kace Tea",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "berri",
-      "brand": "Berri",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "mija",
-      "brand": "MIJA",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "tuyyo",
-      "brand": "Tuyyo Foods",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "levl",
-      "brand": "LEVL",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "kolagoodies",
-      "brand": "Kola Goodies",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "hushandhush",
-      "brand": "Hush & Hush",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "graymatter",
-      "brand": "Graymatter",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "forallfolks",
-      "brand": "For All Folks",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "halmi",
-      "brand": "Halmi",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "waju",
-      "brand": "WAJU",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "bighearttea",
-      "brand": "Big Heart Tea",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "needsandwants",
-      "brand": "Needs & Wants",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "olamate",
-      "brand": "Ola Mate",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "zizia",
-      "brand": "Zizia Botanicals",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "xamania",
-      "brand": "Xamania",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "evie",
-      "brand": "Evie",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "ohganics",
-      "brand": "OH!GANICS",
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "xinu",
-      "brand": "Xinú",
-      "firstSeen": "2026-12-09"
-    }
-  ]
+ "note": "Brands already delivered. Never repeat any of these. Append each new brand after delivering it.",
+ "brands": [
+  {
+   "id": "howtea",
+   "brand": "How Tea",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "figlia",
+   "brand": "Figlia",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "summercamp",
+   "brand": "Summer Camp",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "visitor",
+   "brand": "Visitor",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "halfday",
+   "brand": "Halfday",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "tilden",
+   "brand": "Tilden",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "kombu",
+   "brand": "KOMBU",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "launa",
+   "brand": "Launa",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "lifeloophealth",
+   "brand": "Life Loop Health",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "solbiome",
+   "brand": "SolBiome",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "gutbff",
+   "brand": "gutBFF",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "betterblends",
+   "brand": "Better Blends",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "thirstee",
+   "brand": "Thirstee",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "keeorganics",
+   "brand": "KEE Organics",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "loamscience",
+   "brand": "LOAM Science",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "woodenspoonherbs",
+   "brand": "Wooden Spoon Herbs",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "juna",
+   "brand": "Juna",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "dieuxskin",
+   "brand": "Dieux Skin",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "yesday",
+   "brand": "Yes Day",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "sincerelyyours",
+   "brand": "Sincerely Yours",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "arey",
+   "brand": "Arey",
+   "firstSeen": "2026-10"
+  },
+  {
+   "id": "arrival",
+   "brand": "Arrival",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "2o3",
+   "brand": "2O3",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "trubond",
+   "brand": "TruBond",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "pemi",
+   "brand": "Pemi",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "foryou",
+   "brand": "ForYou",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "efpybeauty",
+   "brand": "Efpy Beauty",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "evenmouth",
+   "brand": "Evenmouth",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "lewie",
+   "brand": "Lewie",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "vitanna",
+   "brand": "Vitanna",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "emotionslabs",
+   "brand": "Emotions Labs",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "somostierra",
+   "brand": "Somos Tierra",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "charmsocialtonic",
+   "brand": "Charm Social Tonic",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "solzi",
+   "brand": "SOLZI",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "pillylabs",
+   "brand": "Pilly Labs",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "seramattina",
+   "brand": "Sera & Mattina",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "gummylife",
+   "brand": "Gummy Life",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "vidabebida",
+   "brand": "Vida Bebida",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "maramoli",
+   "brand": "Mar Amoli",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "dappledtonic",
+   "brand": "Dappled Tonic",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "sensewellness",
+   "brand": "Sense Wellness",
+   "firstSeen": "2026-11-18"
+  },
+  {
+   "id": "dynasty",
+   "brand": "Dynasty",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "prox",
+   "brand": "Prox",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "zouck",
+   "brand": "Zouck",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "probiotika",
+   "brand": "Probiotika",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "bebidaviva",
+   "brand": "Bebida Viva",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "tart",
+   "brand": "Tart",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "plainspeak",
+   "brand": "Plainspeak",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "vyve",
+   "brand": "VYVE",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "inseasonskin",
+   "brand": "In Season Skin",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "morethannine",
+   "brand": "More Than Nine",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "stripit",
+   "brand": "StripIt",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "yombeauty",
+   "brand": "Yom Beauty",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "kokomiskincare",
+   "brand": "Kokomi Skincare",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "quiin",
+   "brand": "Quiin",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "ashnaturalconcept",
+   "brand": "ASH Natural Concept",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "brujasana",
+   "brand": "Bruja Sana",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "dearbiology",
+   "brand": "Dear Biology",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "halfcaff",
+   "brand": "Half Caff",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "supsyrup",
+   "brand": "Sup Syrup",
+   "firstSeen": "2026-11-19"
+  },
+  {
+   "id": "landaadaptogenos",
+   "brand": "Landa Adaptógenos",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "umani",
+   "brand": "Umani",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "teiacosmeticos",
+   "brand": "Teia Cosméticos",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "dominga",
+   "brand": "Dominga Kombucha",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "dotti",
+   "brand": "Dotti",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "seltz",
+   "brand": "Seltz",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "botanicus",
+   "brand": "Botanicus",
+   "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "saponiq",
+   "brand": "SaponiQ",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "aurive",
+   "brand": "Aurive",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "sparklewellness",
+   "brand": "Sparkle Wellness",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "navimocktails",
+   "brand": "Navi Mocktails",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "wipeoutbeverages",
+   "brand": "Wipeout Beverages",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "sarilla",
+   "brand": "Sarilla",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "kerativ",
+   "brand": "Kerativ",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "000skin",
+   "brand": "000SKIN",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "guthop",
+   "brand": "GUTHOP",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "moodzee",
+   "brand": "Moodzee",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "muxum",
+   "brand": "Muxum",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "kombuchamiamor",
+   "brand": "Kombucha Mi Amor",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "kierokombucha",
+   "brand": "Kiero Kombucha",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "sunello",
+   "brand": "Sunello",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "nabeverageco",
+   "brand": "NA Beverage Co.",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "elisexelisia",
+   "brand": "elise x elisia",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "timebeambeauty",
+   "brand": "Timebeam Beauty",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "kuit",
+   "brand": "KUIT",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "annapurnakombucha",
+   "brand": "Annapurna Kombucha",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "proyectobotanico",
+   "brand": "Proyecto Botánico",
+   "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "glasrose",
+   "brand": "Glasrose",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "norie",
+   "brand": "Norie",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "bult",
+   "brand": "BULT",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "bovitahealth",
+   "brand": "Bovita Health",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gingerlilytallow",
+   "brand": "Ginger Lily Tallow",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "tryzalt",
+   "brand": "ZALT",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "drinkvibes",
+   "brand": "VIBES Beverages",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "stursi",
+   "brand": "Stursi",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "plaidcircus",
+   "brand": "Plaid Circus",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "purelymushroom",
+   "brand": "Purely Mushroom",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "irisnutrition",
+   "brand": "Iris Nutrition",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "tallowmenow",
+   "brand": "Tallow Me Now",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "nutreluxbeauty",
+   "brand": "NutréLux Beauty",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "sveda",
+   "brand": "SVEDA",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "toothscience",
+   "brand": "ToothScience",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "casanoon",
+   "brand": "Casa Noon",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "osia",
+   "brand": "OSIA",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "driftology",
+   "brand": "Driftology",
+   "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "tenneyson",
+   "brand": "Tenneyson",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "garzarosa",
+   "brand": "Garza Rosa",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "cielosur",
+   "brand": "Cielo Sur Cosmética Natural",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "paradisemx",
+   "brand": "Paradise MX",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "elanutrition",
+   "brand": "Ela Nutrition",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "pickie",
+   "brand": "PiCKiE",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "hopkind",
+   "brand": "Hopkind",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "beaune",
+   "brand": "Beaune",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "sayso",
+   "brand": "SAYSO",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "cynic",
+   "brand": "Cynic",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "sweetr",
+   "brand": "sweetr",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "spyre",
+   "brand": "SPYRE",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "littlesaints",
+   "brand": "Little Saints",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "kuraklub",
+   "brand": "Kura Klub",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "animo",
+   "brand": "ÁNIMO",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "drinkplus",
+   "brand": "DRINKPLUS",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "abejareyna",
+   "brand": "Abeja Reyna",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "konecare",
+   "brand": "Koné Care",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "sesen",
+   "brand": "Sesēn Company",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "saunawater",
+   "brand": "Sauna Water",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "symbi",
+   "brand": "Symbi",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "pow",
+   "brand": "Pow",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "moonbrew",
+   "brand": "MoonBrew",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "tizz",
+   "brand": "TIZZ",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "goodwolf",
+   "brand": "Good Wolf",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "vibbo",
+   "brand": "VIBBO",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "goodbacteria",
+   "brand": "Good Bacteria",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "aluna",
+   "brand": "Aluna",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "afternoontoast",
+   "brand": "Afternoon Toast",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "rmbrkombucha",
+   "brand": "RMBR Kombucha",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "sialb",
+   "brand": "Sialbé",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "pigchi",
+   "brand": "PIGCHI",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "simbitica",
+   "brand": "Simbiótica",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "naanis",
+   "brand": "Naani's",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "nightknight",
+   "brand": "night knight",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "ayurvedist",
+   "brand": "Ayurvedist",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "blueflesh",
+   "brand": "Blue Flesh",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "commons",
+   "brand": "Commons",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "ahal",
+   "brand": "AHAL",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "sensori",
+   "brand": "Sensori",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "goodalibi",
+   "brand": "Good Alibi",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "greenwashsoap",
+   "brand": "Greenwash Soap",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "lavanae",
+   "brand": "LAVANAĒ",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "tomafelix",
+   "brand": "Félix",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "casadelagua",
+   "brand": "Casa del Agua",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "osquoskin",
+   "brand": "OSQUO",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "tamarbody",
+   "brand": "TAMAR Body",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "skilkskin",
+   "brand": "Skilk Skin",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "gemmi",
+   "brand": "Gemmi",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "olilo",
+   "brand": "OLILO",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "zaiie",
+   "brand": "ZAIIE",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "natureofthings",
+   "brand": "Nature of Things",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "drinkbitte",
+   "brand": "Bitte Soda",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "ceibaessentials",
+   "brand": "Ceiba Essentials",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "goodonya",
+   "brand": "GoodOnya",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "wethydration",
+   "brand": "WET Hydration",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "somsleep",
+   "brand": "Som Sleep",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "hellanutrition",
+   "brand": "Hella Nutrition",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "nubelob",
+   "brand": "NubeLob",
+   "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "allwaysdrops",
+   "brand": "Allways Drops",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "uchie",
+   "brand": "Uchie",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "bubluv",
+   "brand": "BUBLUV",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "beneaddlife",
+   "brand": "Bëne Add Life",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "happybeing",
+   "brand": "Happy Being",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "kuii",
+   "brand": "Kuii",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "shinzomatcha",
+   "brand": "Shinzo Matcha",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "ginjan",
+   "brand": "Ginjan Bros",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "healthhack",
+   "brand": "Health Hack",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "ohy",
+   "brand": "OHY",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "kivatonik",
+   "brand": "Kivatonik",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "okra",
+   "brand": "O'kra",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "freshfizzsodas",
+   "brand": "Fresh Fizz Sodas",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "joyburst",
+   "brand": "Joyburst",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "sportea",
+   "brand": "SPORTea",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "dozetea",
+   "brand": "Doze Tea",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "buffed",
+   "brand": "Buffed Energy",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "newcreationsoda",
+   "brand": "New Creation Soda Works",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "syps",
+   "brand": "SYPS",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "wellthee",
+   "brand": "wellthee",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "journe",
+   "brand": "Journée",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "neoprotein",
+   "brand": "Neo Protein",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "droplet",
+   "brand": "Droplet",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "adaptoheal",
+   "brand": "Adaptoheal",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "tryunwind",
+   "brand": "Try Unwind",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "buoy",
+   "brand": "Buoy",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "muracha",
+   "brand": "Muracha",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "theqi",
+   "brand": "The Qi",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "blendsmiths",
+   "brand": "Blendsmiths",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "copinaco",
+   "brand": "Copina Co",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "thehealtea",
+   "brand": "The Healtea",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "drinkjuni",
+   "brand": "Drink Juni",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "superfrau",
+   "brand": "Superfrau",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "betterbooch",
+   "brand": "Better Booch",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "sonni",
+   "brand": "SONNI",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "iota",
+   "brand": "iota",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "boodabutter",
+   "brand": "Booda Butter",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "sonsieskin",
+   "brand": "Sonsie Skin",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "humblebrands",
+   "brand": "Humble Brands",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "kombuchabelot",
+   "brand": "Kombucha Belot",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "pastyman",
+   "brand": "Pasty Man",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "dayly",
+   "brand": "DAYLY",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "witproteins",
+   "brand": "Wit Proteins",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "anori",
+   "brand": "AN ORI",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "nomadic",
+   "brand": "Nomadic",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "logoff",
+   "brand": "Log Off",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "haeskn",
+   "brand": "HAESKN",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "vora",
+   "brand": "VORA",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "imwater",
+   "brand": "im Water",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "buffbeauty",
+   "brand": "Buff Beauty",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "roso",
+   "brand": "Roso",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "dailylioness",
+   "brand": "Daily Lioness",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "sluff",
+   "brand": "Sluff",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "comechido",
+   "brand": "Come Chido",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "macre",
+   "brand": "Macré Cosmetics",
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "create",
+   "brand": "Create",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "lonabeauty",
+   "brand": "LONA Beauty",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "supergut",
+   "brand": "Supergut",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "ponlu",
+   "brand": "Ponlu",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "supermoon",
+   "brand": "Supermoon",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "everydayalchemist",
+   "brand": "Everyday Alchemist",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "dirtygut",
+   "brand": "Dirty Gut",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "bakersbotanics",
+   "brand": "Baker's Botanics",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "rello",
+   "brand": "Rello",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "lasemillacolectivo",
+   "brand": "La Semilla Colectivo",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "theeverydaylab",
+   "brand": "The Everyday Lab",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "esspritz",
+   "brand": "Esspritz",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "durangotallowcompany",
+   "brand": "Durango Tallow Company",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "methodorganics",
+   "brand": "Method Organics",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "santocabo",
+   "brand": "Santo Cabo",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "matchafreak",
+   "brand": "Matcha Freak",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "richlymatcha",
+   "brand": "Richly Matcha",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "momismatcha",
+   "brand": "Momi's Matcha",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "squigs",
+   "brand": "Squigs",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "erdaorganic",
+   "brand": "ERDA Organic",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "evilgoods",
+   "brand": "Evil Goods",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "lasaltco",
+   "brand": "LA Salt Co",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "innosupps",
+   "brand": "Inno Supps",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "basqnyc",
+   "brand": "basq NYC",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "seattlesundries",
+   "brand": "Seattle Sundries",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "heilbronherbs",
+   "brand": "Heilbron Herbs",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "linearbeauty",
+   "brand": "Linear Beauty",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "milliezaynsoap",
+   "brand": "Millie Zayn Soap",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "veredorganicbotanicals",
+   "brand": "Vered Organic Botanicals",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "malamamushrooms",
+   "brand": "Malama Mushrooms",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "liquidyouth",
+   "brand": "Liquid Youth",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "poca",
+   "brand": "POCA",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "heist",
+   "brand": "Heist",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "motif",
+   "brand": "Motif",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "wimpdecaf",
+   "brand": "Wimp Decaf Coffee",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "getvelty",
+   "brand": "Velty",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "waterboy",
+   "brand": "Waterboy",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "vive",
+   "brand": "Vive Organic",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "sunnremedies",
+   "brand": "Sunn Remedies",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "lenose",
+   "brand": "LeNOSE",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "prettytastytea",
+   "brand": "Pretty Tasty Tea",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "hotgirlsoda",
+   "brand": "Hot Girl Soda",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "bawi",
+   "brand": "Bawi",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "chuh",
+   "brand": "CHUH Matcha",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "leisurehydration",
+   "brand": "Leisure Hydration",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "puregeniusprotein",
+   "brand": "Pure Genius Protein",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "fruga",
+   "brand": "FRUGA",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "joey",
+   "brand": "Joe'y",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "explorercoldbrew",
+   "brand": "Explorer Cold Brew",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "bluebear",
+   "brand": "Blue Bear",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "potion",
+   "brand": "Potion",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "avoroots",
+   "brand": "Avoroots",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "zomateacollection",
+   "brand": "Zoma Tea Collection",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "rallybear",
+   "brand": "RallyBear",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "auma",
+   "brand": "AUMA Sparkling Tea",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "slowmornings",
+   "brand": "SlowMornings",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "finnsul",
+   "brand": "FINNSUL",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "esspo",
+   "brand": "Esspo",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "matchamexico",
+   "brand": "Matcha México",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "boticafloral",
+   "brand": "Botica Floral",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "fiome",
+   "brand": "Fiome",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "kacetea",
+   "brand": "Kace Tea",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "berri",
+   "brand": "Berri",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "mija",
+   "brand": "MIJA",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "tuyyo",
+   "brand": "Tuyyo Foods",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "levl",
+   "brand": "LEVL",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "kolagoodies",
+   "brand": "Kola Goodies",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "hushandhush",
+   "brand": "Hush & Hush",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "graymatter",
+   "brand": "Graymatter",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "forallfolks",
+   "brand": "For All Folks",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "halmi",
+   "brand": "Halmi",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "waju",
+   "brand": "WAJU",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "bighearttea",
+   "brand": "Big Heart Tea",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "needsandwants",
+   "brand": "Needs & Wants",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "olamate",
+   "brand": "Ola Mate",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "zizia",
+   "brand": "Zizia Botanicals",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "xamania",
+   "brand": "Xamania",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "evie",
+   "brand": "Evie",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "ohganics",
+   "brand": "OH!GANICS",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "xinu",
+   "brand": "Xinú",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "column",
+   "brand": "Column",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "doctorstolberg",
+   "brand": "Doctor Stolberg",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "drizz",
+   "brand": "Drizz",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "poda",
+   "brand": "Poda",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "tein",
+   "brand": "tein",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "gentheory",
+   "brand": "GĒN THEORY",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "rockysmatcha",
+   "brand": "Rocky's Matcha",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "sunbear",
+   "brand": "Sunbear",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "aire",
+   "brand": "Aire",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "kif",
+   "brand": "Kif",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "perseaapothecary",
+   "brand": "Persea Apothecary",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "antes",
+   "brand": "Àntes",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "motto",
+   "brand": "Motto",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "haru",
+   "brand": "Haru",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "littlefootmatcha",
+   "brand": "Littlefoot Matcha",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "venn",
+   "brand": "VENN",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "colortheorytea",
+   "brand": "Color Theory Tea",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "hyro",
+   "brand": "HYRO",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "kvlhillgardenteas",
+   "brand": "KVL Hill Garden Teas",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "pitahia",
+   "brand": "Pitahia",
+   "firstSeen": "2026-12-10"
+  }
+ ]
 }
